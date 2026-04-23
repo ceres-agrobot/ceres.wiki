@@ -29,7 +29,7 @@ Acts as the hardware abstraction layer between ROS 2 and the embedded or electro
 
 ### 7. ceres_description package
 
-Contains the robot’s structural and visual description. This package typically includes URDF/Xacro models, meshes, material definitions, joint structures, and other assets required for visualization, simulation, and motion planning.
+Contains the robot’s structural and visual description. This package includes URDF/Xacro models, meshes, material definitions, joint structures, and other assets required for visualization, simulation, and motion planning.
 
 ### 8. ceres_estimation package
 
@@ -39,7 +39,7 @@ Implements the state estimation layer of the robot. Its purpose is to fuse data 
 
 Implements the control layer of the robot. This package is responsible for generating actuator-level or subsystem-level commands from desired references, estimated states, and mission objectives, supporting stable and coordinated robot behavior.
 
-### 10. ceres_location package
+### 10. ceres_localization package
 
 Provides the robot’s spatial positioning capabilities within a local or global frame. This package may be used to determine where the robot is in the environment, either through absolute references, relative motion estimation, or integration with external localization sources.
 
@@ -54,9 +54,27 @@ Implements the mathematical models related to robot motion. This package contain
 ### 13. ceres_sim_gz package
 
 Provides the simulation environment integration for CERES using Gazebo Sim. This package includes simulation launch files, bridges, plugins, world files, and interfaces required to test the robot in a virtual environment.
+
 ### 14. ceres_gui package
+
+Implements the human–machine interface of the system. This package provides graphical tools for monitoring, commanding, visualizing robot status, and supporting local operator interaction during development, testing, and operation.
+
 ### 15. ceres_diagnostics package
+
+Monitors the health and operational status of the robot. Its responsibility is to detect faults, evaluate subsystem conditions, report warnings or errors, and support maintenance and debugging processes.
+
 ### 16. ceres_slam package
+
+Implements simultaneous localization and mapping capabilities. This package is responsible for constructing and updating maps of the environment while estimating the robot’s motion within those maps.
+
 ### 17. ceres_safety package
+
+Encapsulates the safety logic of the platform. It enforces operational constraints, validates commands, detects hazardous conditions, and defines protective responses such as emergency stop behaviors, motion inhibition, or degraded operation modes.
+
 ### 18. ceres_missions package
+
+Implements the high-level task and mission logic of the robot. This package coordinates sequences of behaviors, objectives, and operational states required for the execution of complete autonomous or semi-autonomous missions.
+
 ### 19. ceres_api package
+
+Provides the external software interface of the CERES platform. This package exposes APIs, service bridges, or integration endpoints that allow communication with external applications such as mobile apps, remote dashboards, backend services, or cloud infrastructure.
