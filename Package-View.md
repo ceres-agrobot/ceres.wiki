@@ -3,6 +3,10 @@ CERES is conceived as a complex robotic system whose development requires a well
 
 ![](https://github.com/ceres-agrobot/ceres/blob/main/ceres/public/img/CERES_PD.png)
 
+The CERES software architecture is organized into specialized ROS 2 packages, each one designed to encapsulate a clear responsibility within the system. This modular decomposition improves maintainability, reduces coupling, and supports the scalable evolution of the platform across simulation, hardware integration, autonomy, and external system interaction.
+
+## What is the responsibility of each package?
+
 ### 1. ceres package
 
 The root package of the CERES project. It provides the global identity of the system and may serve as the top-level entry point for documentation, shared configuration references, and overall project organization.
