@@ -1,1 +1,3 @@
-Package View
+## Why we need a package structure?
+CERES is conceived as a complex robotic system whose development requires a well-defined ROS 2 software architecture. To ensure scalability and maintainability, the system must be organized into coherent and decoupled packages, each one with a specific responsibility. This architectural view introduces the main ROS 2 packages of CERES and explains how they interact with one another. It serves as the starting pint for understanding the internal software organization of the project and the design principles that guide its evolution.
+[![alt](url)](https://github.com/ceres-agrobot/ceres/blob/main/ceres/public/img/CERES_PD.png)
