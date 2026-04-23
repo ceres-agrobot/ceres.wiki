@@ -62,5 +62,16 @@ Used for deterministic and lightweight communication with embedded peripherals, 
 ### UART
 
 Used for serial communication with devices such as GPS modules or embedded peripherals with simpler interface requirements.
-### 
+
+### CAN
+
+Used as a robust field communication bus between the onboard computer and the embedded control layer, enabling reliable command and telemetry exchange in distributed robotic hardware.
+
+### SSH / WebSocket
+
+Used for local supervision, debugging, and operator-level interaction between the onboard computer and the local control panel.
+
+### HTTPS / TCP
+
+Used for communication between the robot, backend services, and mobile applications in the cloud-connected layer of the system.
 
